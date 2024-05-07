@@ -9,3 +9,5 @@ Simple list collecting environment data in attempt to analyze SEMS portal update
 | Partialy OK | 131 sec | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | OK | 180 sec          | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | OK | 1 sec            | 3648EM     | 1314J                       | GA10081-22-00P - UDP |  4.13.32               | AVM   | smileyman|
+| NO | < 150 sec        | 15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP_Link | sergioafeo |
+| OK | >= 150 sec       | 15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP_Link | sergioafeo |
