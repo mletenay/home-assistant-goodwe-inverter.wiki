@@ -11,4 +11,4 @@ Simple list collecting environment data in attempt to analyze SEMS portal update
 | OK | 1 sec            | 3648EM     | 1314J                       | GA10081-22-00P - UDP |  4.13.32               | AVM   | smileyman|
 | NO | < 150 sec        | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP-Link | sergioafeo |
 | OK | >= 150 sec       | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP-Link | sergioafeo |
-| OK | 180 sec          | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritz | RalfWinter |
+| OK | 180 sec          | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | RalfWinter |
