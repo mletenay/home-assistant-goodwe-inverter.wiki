@@ -4,7 +4,7 @@ Simple list collecting environment data in attempt to analyze SEMS portal update
 
 | OK/NO | Poll interval | Model name | Firmware                    | Dongle Type | Wifi Dongle fw  | Network | Nick/Name |
 | ----- | ------------- | ---------- | --------------------------- | ----------- |---------------- | --------| --------- |
-| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 |             |                 | UniFi   | mletenay  |
+| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 |             | V1.1.1.2        | UniFi   | mletenay  |
 | NOTOK | 1 sec         | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | Partialy OK | 131 sec | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | OK | 180 sec          | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
