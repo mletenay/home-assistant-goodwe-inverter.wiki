@@ -1,6 +1,10 @@
 Welcome to the home-assistant-goodwe-inverter wiki!
 
-Simple list collecting environment data in attempt to analyze SEMS portal update problems.
+Simple list collecting environment data in attempt to analyze SEMS portal update problems.  
+https://github.com/mletenay/home-assistant-goodwe-inverter/issues/207  
+https://github.com/home-assistant/core/issues/101817  
+https://github.com/marcelblijleven/goodwe/issues/49  
+
 
 | OK/NO | Poll interval | Model name | Firmware                    | Dongle Type | Wifi Dongle fw  | Network | Nick/Name |
 | ----- | ------------- | ---------- | --------------------------- | ----------- |---------------- | --------| --------- |
