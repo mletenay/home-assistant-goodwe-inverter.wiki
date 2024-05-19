@@ -16,3 +16,5 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | NO | < 150 sec        | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP-Link | sergioafeo |
 | OK | >= 150 sec       | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit (GA10081-44-00P?) - TCP or UDP | V1.1.3.14 | TP-Link | sergioafeo |
 | OK | 180 sec          | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | RalfWinter |
+| OK | 5 sec            | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi/LAN Kit 2.0 | V1.3.53       | AVM Fritzbox | jhedemann24 |
+| NOTOK | 600 sec       | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | jhedemann24 |
