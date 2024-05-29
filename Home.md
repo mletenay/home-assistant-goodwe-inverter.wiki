@@ -18,3 +18,4 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | OK | 180 sec          | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | RalfWinter |
 | OK | 5 sec            | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi/LAN Kit 2.0 | V1.3.53       | AVM Fritzbox | jhedemann24 |
 | NOTOK | 600 sec       | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | jhedemann24 |
+| NOTOK | default HA.   | GW5K-DT      | 9.9.11 / None               | LAN kit  V1.0.14            | KPN Router/UNIFY but wired)| reppatso |
