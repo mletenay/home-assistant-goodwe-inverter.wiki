@@ -8,7 +8,8 @@ https://github.com/marcelblijleven/goodwe/issues/49
 
 | OK/NO | Poll interval | Model name | Firmware                    | Dongle Type | Wifi Dongle fw  | Network | Nick/Name |
 | ----- | ------------- | ---------- | --------------------------- | ----------- |---------------- | --------| --------- |
-| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 | Wi-Fi Kit   | V1.1.1.2        | UniFi   | mletenay  |
+| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 | Wi-Fi Box / HF-GDW-0004 P/N: 151-30045-01 | V1.1.1.2        | UniFi   | mletenay  |
+| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 | Wi-Fi Kit / HF-GDW-0002 P/N: 151-30045-02  | V1.1.2.1        | UniFi   | mletenay |
 | NOTOK | 1 sec         | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | Partialy OK | 131 sec | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | OK | 180 sec          | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
@@ -18,4 +19,4 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | OK | 180 sec          | GW15K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | RalfWinter |
 | OK | 5 sec            | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi/LAN Kit 2.0 | V1.3.53       | AVM Fritzbox | jhedemann24 |
 | NOTOK | 600 sec       | GW20K-ET     | DSP 07.7068 ARM 08.401      | Wi-Fi Kit | V1.1.3.14       | AVM Fritzbox | jhedemann24 |
-| NOTOK | default HA.   | GW5K-DT      | 9.9.11 / None               | LAN kit  V1.0.14            | KPN Router/UNIFY but wired)| reppatso |
+| NOTOK | default HA.   | GW5K-DT      | 9.9.11 / None               | LAN kit   | V1.0.14         | KPN Router/UNIFY but wired)| reppatso |
