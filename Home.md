@@ -8,7 +8,8 @@ https://github.com/marcelblijleven/goodwe/issues/49
 
 | OK/NO | Poll interval | Model name | Firmware                    | Dongle Type | Wifi Dongle fw  | Network | Nick/Name |
 | ----- | ------------- | ---------- | --------------------------- | ----------- |---------------- | --------| --------- |
-| OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 | Wi-Fi Box / HF-GDW-0004 P/N: 151-30045-01 | V1.1.1.2        | UniFi   | mletenay  |
+| OK    | 5 sec         | ET-10K     | 10.10.23 | Wi-Fi Box / HF-GDW-0004 P/N: 151-30045-01 | V1.1.1.2        | UniFi   | mletenay  |
+| OK    | 5 sec         | ET-10K     | 12.12.28 | Wi-Fi Box / HF-GDW-0004 P/N: 151-30045-01 | V1.1.1.2        | UniFi   | mletenay  |
 | OK    | 5 sec         | ET-10K     | 04029-10-S11 / 02041-23-S00 | Wi-Fi Kit / HF-GDW-0002 P/N: 151-30045-02  | V1.1.2.1        | UniFi   | mletenay |
 | NOTOK | 1 sec         | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
 | Partialy OK | 131 sec | DT-10K     | 20.20.38                    | GA10081-44-00P - UDP |  4.13.32               | AVM   | smileyman|
