@@ -23,3 +23,4 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | NOTOK | default HA.   | GW6K-ES-20   | DSP 07.7202 ARM 8.401       | Wi-Fi kit | V1.33.14        | Zyxel DX3301 | ZzedRaspberryItaly
 | NO | 2 sec   | GW6000-MS-30   | DSP 00.7017.00.13 ARM 3.26       | Wi-Fi kit | unsure        | Asus RT-AX56U | gitboi-99 |
 | OK | 180 sec   | GW6000-MS-30   | DSP 00.7017.00.13 ARM 3.26       | Wi-Fi kit | unsure        | Asus RT-AX56U | gitboi-99 |
+| OK | 127     | GW8000-SDT-20    |  20.20.14 / None                 | Wi-Fi kit | unsure        | OpSense UniFi-AP | oddife |
