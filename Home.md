@@ -24,4 +24,4 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | NO | 2 sec   | GW6000-MS-30   | DSP 00.7017.00.13 ARM 3.26       | Wi-Fi kit | unsure        | Asus RT-AX56U | gitboi-99 |
 | OK | 180 sec   | GW6000-MS-30   | DSP 00.7017.00.13 ARM 3.26       | Wi-Fi kit | unsure        | Asus RT-AX56U | gitboi-99 |
 | OK | 151 sec   | GW8000-SDT-20    |  20.20.14 / None                 | Wi-Fi kit | V1.1.3.14 | OpSense UniFi-AP | oddife |
-| OK | 5 sec UDP  | GW5048D-ES    |  2323E / 1262520 | Wi-Fi kit | V1.0.3.8 | Ruckus unleashed | R750 |
+| OK | 5 sec UDP  | GW5048D-ES    |  2323E / 1262520 | Wi-Fi kit | V1.0.3.8 | Ruckus unleashed | nzkiwi68 |
