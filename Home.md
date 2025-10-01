@@ -26,4 +26,5 @@ https://github.com/marcelblijleven/goodwe/issues/49
 | OK | 151 sec   | GW8000-SDT-20    |  20.20.14 / None                 | Wi-Fi kit | V1.1.3.14 | OpSense UniFi-AP | oddife |
 | OK | 5 sec UDP  | GW5048D-ES    | 1262522, DSP 23, ARM 14 | Wi-Fi kit | V1.0.3.8 | Ruckus unleashed | nzkiwi68 |
 | NOTOK | <5 sec UDP  | GW5048D-ES    | 1262522, DSP 23, ARM 14 | Wi-Fi kit | V1.0.3.8 | Ruckus unleashed | nzkiwi68 |
+| OK | 5 sec UDP  | GW5000-ES-20    | 1262522, DSP 10.10101, ARM 11.434 | Wi-Fi kit | V1.3.53 | Ruckus unleashed | nzkiwi68 |
 | OK | 5 sec UDP  | BPS5000    | 6082022, DSP 23, ARM 14 | Wi-Fi kit | V1.0.3.8 | Ubiquity | saltydog |
